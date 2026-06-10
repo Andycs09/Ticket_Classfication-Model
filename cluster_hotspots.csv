@@ -1,0 +1,2196 @@
+cluster,cluster_label,Tech_City,ticket_count
+23,Software Issue,Kochi,20
+23,Software Issue,Tiruchirappalli,19
+23,Software Issue,Patna,19
+23,Software Issue,Kolkata,19
+23,Software Issue,Kanpur,19
+23,Software Issue,Nashik,18
+23,Software Issue,Hubli,17
+23,Software Issue,Jaipur,17
+23,Software Issue,Jodhpur,17
+23,Software Issue,Chennai,16
+23,Software Issue,Mangalore,16
+23,Software Issue,Warangal,15
+23,Software Issue,Dehradun,15
+23,Software Issue,Jamshedpur,15
+23,Software Issue,Delhi,15
+23,Software Issue,Surat,15
+23,Software Issue,Faridabad,15
+23,Software Issue,Ghaziabad,15
+23,Software Issue,Agra,15
+23,Software Issue,Siliguri,14
+33,Troubleshooting,Gurgaon,14
+23,Software Issue,Nagpur,14
+23,Software Issue,Mysore,14
+23,Software Issue,Salem,14
+23,Software Issue,Bhopal,14
+33,Troubleshooting,Madurai,14
+2,Application Crash,Belgaum,13
+2,Application Crash,Coimbatore,13
+23,Software Issue,Pune,13
+23,Software Issue,Aurangabad,13
+23,Software Issue,Raipur,13
+23,Software Issue,Bhubaneswar,13
+8,Unresolved Issue,Jamshedpur,13
+2,Application Crash,Thiruvananthapuram,13
+13,Error Message,Jaipur,13
+23,Software Issue,Mohali,13
+23,Software Issue,Vadodara,13
+10,Critical Assistance Needed,Indore,13
+23,Software Issue,Guwahati,13
+23,Software Issue,Chandigarh,12
+23,Software Issue,Amritsar,12
+10,Critical Assistance Needed,Delhi,12
+23,Software Issue,Belgaum,12
+2,Application Crash,Mysore,12
+2,Application Crash,Nashik,12
+23,Software Issue,Udaipur,12
+12,Firmware Update Error,Thiruvananthapuram,12
+0,Security Issue,Dehradun,12
+13,Error Message,Nashik,12
+0,Security Issue,Ranchi,12
+0,Security Issue,Faridabad,12
+23,Software Issue,Noida,12
+3,Guidance Request,Vijayawada,11
+23,Software Issue,Hyderabad,11
+12,Firmware Update Error,Hyderabad,11
+12,Firmware Update Error,Warangal,11
+8,Unresolved Issue,Mumbai,11
+8,Unresolved Issue,Bhubaneswar,11
+12,Firmware Update Error,Chandigarh,11
+23,Software Issue,Visakhapatnam,11
+10,Critical Assistance Needed,Mysore,11
+3,Guidance Request,Nashik,11
+3,Guidance Request,Salem,11
+3,Guidance Request,Mysore,11
+3,Guidance Request,Kanpur,11
+13,Error Message,Bhopal,11
+0,Security Issue,Mohali,11
+5,Factory Reset,Nashik,11
+13,Error Message,Siliguri,11
+2,Application Crash,Vadodara,11
+13,Error Message,Hubli,11
+2,Application Crash,Raipur,11
+3,Guidance Request,Surat,11
+2,Application Crash,Mohali,11
+8,Unresolved Issue,Kochi,10
+3,Guidance Request,Siliguri,10
+10,Critical Assistance Needed,Jodhpur,10
+33,Troubleshooting,Hyderabad,10
+3,Guidance Request,Hyderabad,10
+33,Troubleshooting,Kolkata,10
+10,Critical Assistance Needed,Surat,10
+53,Troubleshooting,Madurai,10
+23,Software Issue,Mumbai,10
+2,Application Crash,Faridabad,10
+2,Application Crash,Patna,10
+42,Configuration Issue,Ghaziabad,10
+23,Software Issue,Lucknow,10
+6,Battery Life Issue,Mysore,10
+13,Error Message,Thiruvananthapuram,10
+23,Software Issue,Indore,10
+0,Security Issue,Mysore,10
+13,Error Message,Faridabad,10
+16,Hardware Issue,Ranchi,10
+6,Battery Life Issue,Mohali,10
+13,Error Message,Surat,10
+12,Firmware Update Error,Jodhpur,10
+33,Troubleshooting,Salem,10
+0,Security Issue,Nashik,10
+0,Security Issue,Noida,10
+0,Security Issue,Pune,10
+5,Factory Reset,Jodhpur,10
+0,Security Issue,Udaipur,10
+23,Software Issue,Ahmedabad,10
+23,Software Issue,Gwalior,10
+13,Error Message,Delhi,10
+0,Security Issue,Lucknow,9
+10,Critical Assistance Needed,Siliguri,9
+10,Critical Assistance Needed,Vadodara,9
+3,Guidance Request,Chandigarh,9
+2,Application Crash,Siliguri,9
+3,Guidance Request,Belgaum,9
+5,Factory Reset,Salem,9
+5,Factory Reset,Surat,9
+23,Software Issue,Thiruvananthapuram,9
+5,Factory Reset,Visakhapatnam,9
+5,Factory Reset,Gurgaon,9
+23,Software Issue,Vijayawada,9
+3,Guidance Request,Hubli,9
+3,Guidance Request,Guwahati,9
+0,Security Issue,Jaipur,9
+10,Critical Assistance Needed,Jamshedpur,9
+5,Factory Reset,Mangalore,9
+5,Factory Reset,Noida,9
+13,Error Message,Tiruchirappalli,9
+10,Critical Assistance Needed,Kochi,9
+10,Critical Assistance Needed,Kolkata,9
+3,Guidance Request,Visakhapatnam,9
+5,Factory Reset,Kochi,9
+0,Security Issue,Indore,9
+10,Critical Assistance Needed,Dehradun,9
+3,Guidance Request,Gwalior,9
+10,Critical Assistance Needed,Chennai,9
+10,Critical Assistance Needed,Noida,9
+3,Guidance Request,Madurai,9
+10,Critical Assistance Needed,Raipur,9
+33,Troubleshooting,Chennai,9
+5,Factory Reset,Kanpur,9
+3,Guidance Request,Jaipur,9
+13,Error Message,Noida,9
+12,Firmware Update Error,Coimbatore,9
+13,Error Message,Indore,9
+3,Guidance Request,Udaipur,9
+12,Firmware Update Error,Vadodara,9
+8,Unresolved Issue,Kanpur,9
+2,Application Crash,Dehradun,9
+7,Hardware Issue,Warangal,9
+7,Hardware Issue,Mysore,9
+53,Troubleshooting,Coimbatore,9
+5,Factory Reset,Faridabad,9
+2,Application Crash,Ghaziabad,9
+2,Application Crash,Guwahati,9
+2,Application Crash,Bangalore,9
+2,Application Crash,Indore,9
+12,Firmware Update Error,Kolkata,9
+13,Error Message,Bangalore,9
+12,Firmware Update Error,Pune,9
+8,Unresolved Issue,Guwahati,9
+0,Security Issue,Ahmedabad,9
+33,Troubleshooting,Hubli,9
+12,Firmware Update Error,Agra,9
+8,Unresolved Issue,Visakhapatnam,9
+8,Unresolved Issue,Hyderabad,9
+2,Application Crash,Noida,9
+12,Firmware Update Error,Bhubaneswar,9
+12,Firmware Update Error,Guwahati,9
+12,Firmware Update Error,Bangalore,9
+23,Software Issue,Ranchi,9
+12,Firmware Update Error,Amritsar,9
+2,Application Crash,Mumbai,9
+12,Firmware Update Error,Ahmedabad,9
+2,Application Crash,Madurai,9
+8,Unresolved Issue,Belgaum,8
+8,Unresolved Issue,Mohali,8
+8,Unresolved Issue,Madurai,8
+53,Troubleshooting,Agra,8
+8,Unresolved Issue,Coimbatore,8
+42,Configuration Issue,Gwalior,8
+10,Critical Assistance Needed,Bangalore,8
+42,Configuration Issue,Jaipur,8
+5,Factory Reset,Delhi,8
+5,Factory Reset,Vadodara,8
+6,Battery Life Issue,Coimbatore,8
+52,Troubleshooting,Guwahati,8
+5,Factory Reset,Coimbatore,8
+8,Unresolved Issue,Tiruchirappalli,8
+8,Unresolved Issue,Salem,8
+29,Hardware Issue,Mysore,8
+10,Critical Assistance Needed,Ahmedabad,8
+24,Application Issue,Thiruvananthapuram,8
+24,Application Issue,Siliguri,8
+8,Unresolved Issue,Patna,8
+31,Productivity Issue,Warangal,8
+53,Troubleshooting,Pune,8
+8,Unresolved Issue,Nagpur,8
+10,Critical Assistance Needed,Agra,8
+8,Unresolved Issue,Indore,8
+5,Factory Reset,Mohali,8
+3,Guidance Request,Vadodara,8
+12,Firmware Update Error,Nagpur,8
+33,Troubleshooting,Jamshedpur,8
+2,Application Crash,Amritsar,8
+23,Software Issue,Madurai,8
+1,Charging Issue,Vijayawada,8
+33,Troubleshooting,Mumbai,8
+12,Firmware Update Error,Dehradun,8
+12,Firmware Update Error,Gwalior,8
+12,Firmware Update Error,Lucknow,8
+12,Firmware Update Error,Mangalore,8
+12,Firmware Update Error,Siliguri,8
+2,Application Crash,Mangalore,8
+12,Firmware Update Error,Surat,8
+13,Error Message,Belgaum,8
+13,Error Message,Gurgaon,8
+13,Error Message,Guwahati,8
+16,Hardware Issue,Lucknow,8
+0,Security Issue,Nagpur,8
+0,Security Issue,Kolkata,8
+0,Security Issue,Hyderabad,8
+0,Security Issue,Delhi,8
+2,Application Crash,Lucknow,8
+12,Firmware Update Error,Kochi,8
+2,Application Crash,Pune,8
+10,Critical Assistance Needed,Thiruvananthapuram,8
+3,Guidance Request,Faridabad,8
+33,Troubleshooting,Faridabad,8
+3,Guidance Request,Mohali,8
+10,Critical Assistance Needed,Ranchi,8
+22,Network Issue,Nashik,8
+3,Guidance Request,Mumbai,8
+2,Application Crash,Warangal,8
+10,Critical Assistance Needed,Nashik,8
+33,Troubleshooting,Coimbatore,8
+3,Guidance Request,Jamshedpur,8
+2,Application Crash,Ranchi,8
+10,Critical Assistance Needed,Pune,7
+52,Troubleshooting,Mumbai,7
+10,Critical Assistance Needed,Bhopal,7
+29,Hardware Issue,Mangalore,7
+13,Error Message,Hyderabad,7
+6,Battery Life Issue,Bhubaneswar,7
+13,Error Message,Jodhpur,7
+13,Error Message,Jamshedpur,7
+6,Battery Life Issue,Agra,7
+5,Factory Reset,Warangal,7
+6,Battery Life Issue,Kolkata,7
+13,Error Message,Kanpur,7
+5,Factory Reset,Udaipur,7
+13,Error Message,Kochi,7
+13,Error Message,Patna,7
+5,Factory Reset,Ranchi,7
+10,Critical Assistance Needed,Nagpur,7
+14,Hardware Issue,Amritsar,7
+23,Software Issue,Bangalore,7
+6,Battery Life Issue,Kanpur,7
+6,Battery Life Issue,Patna,7
+13,Error Message,Amritsar,7
+23,Software Issue,Gurgaon,7
+8,Unresolved Issue,Pune,7
+8,Unresolved Issue,Nashik,7
+53,Troubleshooting,Gwalior,7
+8,Unresolved Issue,Mysore,7
+11,Software Issue,Vadodara,7
+5,Factory Reset,Nagpur,7
+53,Troubleshooting,Warangal,7
+24,Application Issue,Vadodara,7
+12,Firmware Update Error,Delhi,7
+12,Firmware Update Error,Ghaziabad,7
+53,Troubleshooting,Siliguri,7
+8,Unresolved Issue,Gurgaon,7
+8,Unresolved Issue,Delhi,7
+10,Critical Assistance Needed,Mangalore,7
+10,Critical Assistance Needed,Warangal,7
+8,Unresolved Issue,Amritsar,7
+8,Unresolved Issue,Agra,7
+41,Guidance Request,Dehradun,7
+41,Guidance Request,Ahmedabad,7
+28,Security Issue,Gwalior,7
+29,Hardware Issue,Ahmedabad,7
+8,Unresolved Issue,Ranchi,7
+6,Battery Life Issue,Noida,7
+14,Hardware Issue,Ranchi,7
+14,Hardware Issue,Gurgaon,7
+1,Charging Issue,Faridabad,7
+0,Security Issue,Salem,7
+0,Security Issue,Surat,7
+16,Hardware Issue,Coimbatore,7
+0,Security Issue,Vijayawada,7
+5,Factory Reset,Chennai,7
+0,Security Issue,Visakhapatnam,7
+4,Software Issue,Tiruchirappalli,7
+2,Application Crash,Aurangabad,7
+33,Troubleshooting,Ahmedabad,7
+4,Software Issue,Amritsar,7
+1,Charging Issue,Ranchi,7
+3,Guidance Request,Bhopal,7
+1,Charging Issue,Guwahati,7
+1,Charging Issue,Pune,7
+1,Charging Issue,Hubli,7
+1,Charging Issue,Patna,7
+33,Troubleshooting,Raipur,7
+33,Troubleshooting,Warangal,7
+3,Guidance Request,Warangal,7
+33,Troubleshooting,Ranchi,7
+33,Troubleshooting,Udaipur,7
+33,Troubleshooting,Tiruchirappalli,7
+33,Troubleshooting,Bhopal,7
+33,Troubleshooting,Surat,7
+3,Guidance Request,Ranchi,7
+0,Security Issue,Siliguri,7
+1,Charging Issue,Mangalore,7
+31,Productivity Issue,Mangalore,7
+31,Productivity Issue,Jamshedpur,7
+5,Factory Reset,Ghaziabad,7
+0,Security Issue,Hubli,7
+5,Factory Reset,Jamshedpur,7
+0,Security Issue,Coimbatore,7
+3,Guidance Request,Dehradun,7
+2,Application Crash,Surat,7
+0,Security Issue,Chandigarh,7
+3,Guidance Request,Kolkata,7
+2,Application Crash,Tiruchirappalli,7
+2,Application Crash,Visakhapatnam,7
+31,Productivity Issue,Gwalior,7
+0,Security Issue,Patna,7
+4,Software Issue,Jamshedpur,7
+53,Troubleshooting,Mangalore,6
+3,Guidance Request,Patna,6
+53,Troubleshooting,Mohali,6
+52,Troubleshooting,Chandigarh,6
+10,Critical Assistance Needed,Udaipur,6
+3,Guidance Request,Pune,6
+10,Critical Assistance Needed,Mohali,6
+3,Guidance Request,Delhi,6
+33,Troubleshooting,Delhi,6
+10,Critical Assistance Needed,Patna,6
+3,Guidance Request,Mangalore,6
+3,Guidance Request,Noida,6
+3,Guidance Request,Chennai,6
+5,Factory Reset,Mysore,6
+10,Critical Assistance Needed,Kanpur,6
+3,Guidance Request,Tiruchirappalli,6
+8,Unresolved Issue,Kolkata,6
+8,Unresolved Issue,Lucknow,6
+52,Troubleshooting,Hubli,6
+42,Configuration Issue,Amritsar,6
+42,Configuration Issue,Bhopal,6
+14,Hardware Issue,Nagpur,6
+8,Unresolved Issue,Thiruvananthapuram,6
+31,Productivity Issue,Nashik,6
+42,Configuration Issue,Chandigarh,6
+8,Unresolved Issue,Vadodara,6
+4,Software Issue,Hyderabad,6
+8,Unresolved Issue,Warangal,6
+31,Productivity Issue,Noida,6
+53,Troubleshooting,Thiruvananthapuram,6
+22,Network Issue,Hubli,6
+4,Software Issue,Bangalore,6
+42,Configuration Issue,Patna,6
+10,Critical Assistance Needed,Chandigarh,6
+5,Factory Reset,Mumbai,6
+24,Application Issue,Jodhpur,6
+10,Critical Assistance Needed,Gurgaon,6
+10,Critical Assistance Needed,Guwahati,6
+14,Hardware Issue,Kochi,6
+11,Software Issue,Bhubaneswar,6
+2,Application Crash,Bhubaneswar,6
+11,Software Issue,Dehradun,6
+1,Charging Issue,Belgaum,6
+13,Error Message,Chandigarh,6
+13,Error Message,Chennai,6
+13,Error Message,Dehradun,6
+35,Security Issue,Dehradun,6
+0,Security Issue,Raipur,6
+13,Error Message,Kolkata,6
+13,Error Message,Lucknow,6
+13,Error Message,Madurai,6
+35,Security Issue,Salem,6
+0,Security Issue,Jodhpur,6
+0,Security Issue,Jamshedpur,6
+13,Error Message,Ranchi,6
+13,Error Message,Salem,6
+0,Security Issue,Gwalior,6
+0,Security Issue,Guwahati,6
+13,Error Message,Udaipur,6
+13,Error Message,Vijayawada,6
+13,Error Message,Warangal,6
+0,Security Issue,Ghaziabad,6
+0,Security Issue,Chennai,6
+0,Security Issue,Belgaum,6
+14,Hardware Issue,Chennai,6
+0,Security Issue,Amritsar,6
+16,Hardware Issue,Bhubaneswar,6
+13,Error Message,Aurangabad,6
+3,Guidance Request,Agra,6
+16,Hardware Issue,Vijayawada,6
+2,Application Crash,Salem,6
+2,Application Crash,Nagpur,6
+2,Application Crash,Kolkata,6
+53,Troubleshooting,Jaipur,6
+2,Application Crash,Hubli,6
+53,Troubleshooting,Hyderabad,6
+2,Application Crash,Gwalior,6
+11,Software Issue,Pune,6
+2,Application Crash,Gurgaon,6
+53,Troubleshooting,Ghaziabad,6
+4,Software Issue,Nashik,6
+2,Application Crash,Bhopal,6
+33,Troubleshooting,Kochi,6
+12,Firmware Update Error,Bhopal,6
+33,Troubleshooting,Pune,6
+1,Charging Issue,Mysore,6
+12,Firmware Update Error,Hubli,6
+33,Troubleshooting,Thiruvananthapuram,6
+33,Troubleshooting,Vadodara,6
+12,Firmware Update Error,Mumbai,6
+12,Firmware Update Error,Nashik,6
+12,Firmware Update Error,Noida,6
+12,Firmware Update Error,Ranchi,6
+8,Unresolved Issue,Jaipur,6
+6,Battery Life Issue,Siliguri,6
+7,Hardware Issue,Bhubaneswar,6
+31,Productivity Issue,Chennai,6
+6,Battery Life Issue,Bangalore,6
+52,Troubleshooting,Mohali,6
+6,Battery Life Issue,Chennai,6
+5,Factory Reset,Dehradun,6
+29,Hardware Issue,Noida,6
+6,Battery Life Issue,Delhi,6
+39,Recovering Issue,Pune,6
+7,Hardware Issue,Vijayawada,6
+5,Factory Reset,Bhubaneswar,6
+14,Hardware Issue,Raipur,6
+29,Hardware Issue,Kochi,6
+5,Factory Reset,Bhopal,6
+7,Hardware Issue,Noida,6
+41,Guidance Request,Bhubaneswar,6
+35,Security Issue,Patna,6
+7,Hardware Issue,Mangalore,6
+14,Hardware Issue,Salem,6
+5,Factory Reset,Bangalore,6
+7,Hardware Issue,Kolkata,6
+28,Security Issue,Coimbatore,6
+22,Network Issue,Dehradun,6
+6,Battery Life Issue,Nagpur,6
+44,Software Issue,Gurgaon,6
+44,Software Issue,Ranchi,6
+28,Security Issue,Indore,6
+44,Software Issue,Jaipur,6
+5,Factory Reset,Agra,6
+7,Hardware Issue,Delhi,6
+28,Security Issue,Siliguri,6
+29,Hardware Issue,Pune,6
+7,Hardware Issue,Raipur,6
+7,Hardware Issue,Bangalore,6
+29,Hardware Issue,Vadodara,6
+5,Factory Reset,Pune,6
+5,Factory Reset,Raipur,6
+8,Unresolved Issue,Faridabad,6
+5,Factory Reset,Patna,6
+5,Factory Reset,Lucknow,6
+8,Unresolved Issue,Chennai,6
+52,Troubleshooting,Madurai,6
+8,Unresolved Issue,Chandigarh,6
+5,Factory Reset,Madurai,6
+8,Unresolved Issue,Bhopal,6
+41,Guidance Request,Vijayawada,6
+29,Hardware Issue,Raipur,6
+6,Battery Life Issue,Amritsar,6
+28,Security Issue,Vijayawada,5
+44,Software Issue,Jodhpur,5
+22,Network Issue,Tiruchirappalli,5
+6,Battery Life Issue,Ranchi,5
+44,Software Issue,Lucknow,5
+33,Troubleshooting,Siliguri,5
+29,Hardware Issue,Gurgaon,5
+12,Firmware Update Error,Jaipur,5
+5,Factory Reset,Ahmedabad,5
+1,Charging Issue,Lucknow,5
+14,Hardware Issue,Ghaziabad,5
+11,Software Issue,Salem,5
+6,Battery Life Issue,Nashik,5
+0,Security Issue,Bhopal,5
+16,Hardware Issue,Jodhpur,5
+5,Factory Reset,Aurangabad,5
+2,Application Crash,Delhi,5
+22,Network Issue,Agra,5
+12,Firmware Update Error,Madurai,5
+1,Charging Issue,Nashik,5
+12,Firmware Update Error,Faridabad,5
+11,Software Issue,Visakhapatnam,5
+29,Hardware Issue,Chennai,5
+33,Troubleshooting,Mohali,5
+52,Troubleshooting,Raipur,5
+33,Troubleshooting,Mysore,5
+1,Charging Issue,Tiruchirappalli,5
+28,Security Issue,Thiruvananthapuram,5
+33,Troubleshooting,Nashik,5
+12,Firmware Update Error,Aurangabad,5
+33,Troubleshooting,Noida,5
+33,Troubleshooting,Patna,5
+14,Hardware Issue,Warangal,5
+16,Hardware Issue,Hyderabad,5
+1,Charging Issue,Salem,5
+33,Troubleshooting,Visakhapatnam,5
+12,Firmware Update Error,Chennai,5
+33,Troubleshooting,Kanpur,5
+44,Software Issue,Jamshedpur,5
+6,Battery Life Issue,Thiruvananthapuram,5
+33,Troubleshooting,Vijayawada,5
+13,Error Message,Nagpur,5
+14,Hardware Issue,Bangalore,5
+6,Battery Life Issue,Faridabad,5
+13,Error Message,Bhubaneswar,5
+40,Recovering Issue,Hyderabad,5
+13,Error Message,Coimbatore,5
+0,Security Issue,Gurgaon,5
+29,Hardware Issue,Mohali,5
+29,Hardware Issue,Mumbai,5
+16,Hardware Issue,Madurai,5
+1,Charging Issue,Agra,5
+0,Security Issue,Warangal,5
+5,Factory Reset,Indore,5
+6,Battery Life Issue,Mumbai,5
+0,Security Issue,Thiruvananthapuram,5
+39,Recovering Issue,Thiruvananthapuram,5
+5,Factory Reset,Guwahati,5
+6,Battery Life Issue,Chandigarh,5
+0,Security Issue,Mumbai,5
+6,Battery Life Issue,Belgaum,5
+35,Security Issue,Ranchi,5
+13,Error Message,Mohali,5
+13,Error Message,Mumbai,5
+6,Battery Life Issue,Indore,5
+35,Security Issue,Bhubaneswar,5
+6,Battery Life Issue,Jamshedpur,5
+16,Hardware Issue,Mysore,5
+0,Security Issue,Madurai,5
+29,Hardware Issue,Udaipur,5
+5,Factory Reset,Siliguri,5
+29,Hardware Issue,Jodhpur,5
+16,Hardware Issue,Agra,5
+12,Firmware Update Error,Raipur,5
+5,Factory Reset,Belgaum,5
+12,Firmware Update Error,Salem,5
+38,Hardware Issue,Bhubaneswar,5
+5,Factory Reset,Jaipur,5
+13,Error Message,Visakhapatnam,5
+5,Factory Reset,Thiruvananthapuram,5
+13,Error Message,Vadodara,5
+12,Firmware Update Error,Tiruchirappalli,5
+12,Firmware Update Error,Udaipur,5
+6,Battery Life Issue,Jodhpur,5
+55,Network Issue,Ranchi,5
+38,Hardware Issue,Bangalore,5
+57,Hardware Issue,Jodhpur,5
+29,Hardware Issue,Hubli,5
+33,Troubleshooting,Bangalore,5
+53,Troubleshooting,Hubli,5
+33,Troubleshooting,Agra,5
+53,Troubleshooting,Surat,5
+51,Software Issue,Coimbatore,5
+53,Troubleshooting,Salem,5
+31,Productivity Issue,Udaipur,5
+51,Software Issue,Faridabad,5
+24,Application Issue,Patna,5
+42,Configuration Issue,Mumbai,5
+38,Hardware Issue,Nagpur,5
+38,Hardware Issue,Mohali,5
+42,Configuration Issue,Nashik,5
+14,Hardware Issue,Madurai,5
+41,Guidance Request,Nashik,5
+44,Software Issue,Udaipur,5
+14,Hardware Issue,Pune,5
+41,Guidance Request,Kochi,5
+10,Critical Assistance Needed,Coimbatore,5
+41,Guidance Request,Indore,5
+31,Productivity Issue,Bangalore,5
+14,Hardware Issue,Vijayawada,5
+7,Hardware Issue,Ranchi,5
+53,Troubleshooting,Mysore,5
+10,Critical Assistance Needed,Hyderabad,5
+4,Software Issue,Vadodara,5
+10,Critical Assistance Needed,Jaipur,5
+44,Software Issue,Coimbatore,5
+4,Software Issue,Faridabad,5
+52,Troubleshooting,Gurgaon,5
+14,Hardware Issue,Mysore,5
+41,Guidance Request,Visakhapatnam,5
+8,Unresolved Issue,Hubli,5
+4,Software Issue,Mumbai,5
+31,Productivity Issue,Delhi,5
+8,Unresolved Issue,Ghaziabad,5
+4,Software Issue,Mangalore,5
+4,Software Issue,Raipur,5
+31,Productivity Issue,Mumbai,5
+42,Configuration Issue,Bangalore,5
+31,Productivity Issue,Nagpur,5
+4,Software Issue,Jodhpur,5
+41,Guidance Request,Salem,5
+4,Software Issue,Jaipur,5
+8,Unresolved Issue,Surat,5
+4,Software Issue,Salem,5
+4,Software Issue,Siliguri,5
+8,Unresolved Issue,Vijayawada,5
+8,Unresolved Issue,Bangalore,5
+42,Configuration Issue,Dehradun,5
+25,Security Issue,Jamshedpur,5
+4,Software Issue,Hubli,5
+42,Configuration Issue,Gurgaon,5
+38,Hardware Issue,Visakhapatnam,5
+41,Guidance Request,Coimbatore,5
+41,Guidance Request,Guwahati,5
+11,Software Issue,Chandigarh,5
+28,Security Issue,Nashik,5
+31,Productivity Issue,Ahmedabad,5
+44,Software Issue,Guwahati,5
+11,Software Issue,Agra,5
+14,Hardware Issue,Indore,5
+3,Guidance Request,Bhubaneswar,5
+28,Security Issue,Mumbai,5
+28,Security Issue,Kochi,5
+52,Troubleshooting,Belgaum,5
+10,Critical Assistance Needed,Lucknow,5
+33,Troubleshooting,Guwahati,5
+11,Software Issue,Hyderabad,5
+40,Recovering Issue,Surat,5
+7,Hardware Issue,Gurgaon,5
+3,Guidance Request,Bangalore,5
+33,Troubleshooting,Ghaziabad,5
+3,Guidance Request,Amritsar,5
+7,Hardware Issue,Ghaziabad,5
+11,Software Issue,Hubli,5
+28,Security Issue,Madurai,5
+11,Software Issue,Kolkata,5
+14,Hardware Issue,Jaipur,5
+11,Software Issue,Mangalore,5
+28,Security Issue,Bhopal,5
+24,Application Issue,Gurgaon,5
+28,Security Issue,Ahmedabad,5
+28,Security Issue,Bangalore,5
+31,Productivity Issue,Gurgaon,5
+2,Application Crash,Hyderabad,5
+33,Troubleshooting,Indore,5
+3,Guidance Request,Coimbatore,5
+11,Software Issue,Guwahati,5
+3,Guidance Request,Lucknow,5
+7,Hardware Issue,Kanpur,5
+44,Software Issue,Agra,5
+3,Guidance Request,Ghaziabad,5
+2,Application Crash,Jodhpur,5
+10,Critical Assistance Needed,Tiruchirappalli,5
+46,Recovering Issue,Vadodara,4
+51,Software Issue,Ahmedabad,4
+16,Hardware Issue,Jamshedpur,4
+49,Hardware Issue,Raipur,4
+51,Software Issue,Kochi,4
+22,Network Issue,Aurangabad,4
+22,Network Issue,Bangalore,4
+44,Software Issue,Patna,4
+44,Software Issue,Nagpur,4
+44,Software Issue,Raipur,4
+44,Software Issue,Salem,4
+22,Network Issue,Kolkata,4
+16,Hardware Issue,Salem,4
+16,Hardware Issue,Noida,4
+44,Software Issue,Mumbai,4
+16,Hardware Issue,Mangalore,4
+22,Network Issue,Jodhpur,4
+51,Software Issue,Indore,4
+17,Network Issue,Amritsar,4
+51,Software Issue,Gurgaon,4
+22,Network Issue,Nagpur,4
+22,Network Issue,Gurgaon,4
+44,Software Issue,Bhubaneswar,4
+17,Network Issue,Jamshedpur,4
+46,Recovering Issue,Thiruvananthapuram,4
+22,Network Issue,Bhopal,4
+22,Network Issue,Patna,4
+22,Network Issue,Gwalior,4
+16,Hardware Issue,Kochi,4
+42,Configuration Issue,Warangal,4
+22,Network Issue,Salem,4
+51,Software Issue,Agra,4
+41,Guidance Request,Bhopal,4
+22,Network Issue,Siliguri,4
+33,Troubleshooting,Bhubaneswar,4
+38,Hardware Issue,Patna,4
+31,Productivity Issue,Vijayawada,4
+38,Hardware Issue,Thiruvananthapuram,4
+38,Hardware Issue,Vijayawada,4
+31,Productivity Issue,Pune,4
+31,Productivity Issue,Kochi,4
+31,Productivity Issue,Jaipur,4
+31,Productivity Issue,Ghaziabad,4
+31,Productivity Issue,Faridabad,4
+31,Productivity Issue,Dehradun,4
+31,Productivity Issue,Belgaum,4
+31,Productivity Issue,Aurangabad,4
+31,Productivity Issue,Amritsar,4
+39,Recovering Issue,Gwalior,4
+39,Recovering Issue,Warangal,4
+29,Hardware Issue,Thiruvananthapuram,4
+29,Hardware Issue,Salem,4
+33,Troubleshooting,Amritsar,4
+33,Troubleshooting,Chandigarh,4
+23,Software Issue,Coimbatore,4
+33,Troubleshooting,Gwalior,4
+35,Security Issue,Mysore,4
+35,Security Issue,Mumbai,4
+35,Security Issue,Mohali,4
+35,Security Issue,Kanpur,4
+35,Security Issue,Jodhpur,4
+35,Security Issue,Faridabad,4
+35,Security Issue,Delhi,4
+35,Security Issue,Coimbatore,4
+35,Security Issue,Belgaum,4
+36,Recovering Issue,Jodhpur,4
+35,Security Issue,Ahmedabad,4
+35,Security Issue,Agra,4
+38,Hardware Issue,Agra,4
+38,Hardware Issue,Belgaum,4
+38,Hardware Issue,Chennai,4
+38,Hardware Issue,Coimbatore,4
+33,Troubleshooting,Jodhpur,4
+29,Hardware Issue,Patna,4
+29,Hardware Issue,Nashik,4
+29,Hardware Issue,Kanpur,4
+40,Recovering Issue,Jaipur,4
+42,Configuration Issue,Bhubaneswar,4
+42,Configuration Issue,Hyderabad,4
+24,Application Issue,Udaipur,4
+42,Configuration Issue,Madurai,4
+24,Application Issue,Mysore,4
+24,Application Issue,Lucknow,4
+24,Application Issue,Kochi,4
+42,Configuration Issue,Raipur,4
+24,Application Issue,Hubli,4
+24,Application Issue,Dehradun,4
+24,Application Issue,Coimbatore,4
+24,Application Issue,Chandigarh,4
+24,Application Issue,Bhubaneswar,4
+42,Configuration Issue,Surat,4
+24,Application Issue,Belgaum,4
+24,Application Issue,Ahmedabad,4
+24,Application Issue,Agra,4
+41,Guidance Request,Ranchi,4
+41,Guidance Request,Pune,4
+41,Guidance Request,Mangalore,4
+40,Recovering Issue,Patna,4
+29,Hardware Issue,Ghaziabad,4
+40,Recovering Issue,Kochi,4
+29,Hardware Issue,Bhubaneswar,4
+29,Hardware Issue,Bhopal,4
+28,Security Issue,Vadodara,4
+40,Recovering Issue,Nashik,4
+40,Recovering Issue,Noida,4
+28,Security Issue,Pune,4
+41,Guidance Request,Kolkata,4
+28,Security Issue,Nagpur,4
+40,Recovering Issue,Pune,4
+28,Security Issue,Hyderabad,4
+28,Security Issue,Gurgaon,4
+41,Guidance Request,Agra,4
+28,Security Issue,Belgaum,4
+16,Hardware Issue,Gwalior,4
+16,Hardware Issue,Hubli,4
+0,Security Issue,Agra,4
+16,Hardware Issue,Guwahati,4
+10,Critical Assistance Needed,Bhubaneswar,4
+11,Software Issue,Kochi,4
+53,Troubleshooting,Kolkata,4
+11,Software Issue,Faridabad,4
+11,Software Issue,Chennai,4
+10,Critical Assistance Needed,Visakhapatnam,4
+10,Critical Assistance Needed,Vijayawada,4
+10,Critical Assistance Needed,Mumbai,4
+10,Critical Assistance Needed,Madurai,4
+53,Troubleshooting,Nagpur,4
+10,Critical Assistance Needed,Faridabad,4
+10,Critical Assistance Needed,Aurangabad,4
+11,Software Issue,Mumbai,4
+10,Critical Assistance Needed,Amritsar,4
+53,Troubleshooting,Nashik,4
+9,Urgent Support Request,Madurai,4
+8,Unresolved Issue,Noida,4
+7,Hardware Issue,Udaipur,4
+16,Hardware Issue,Gurgaon,4
+7,Hardware Issue,Tiruchirappalli,4
+7,Hardware Issue,Salem,4
+7,Hardware Issue,Pune,4
+7,Hardware Issue,Nashik,4
+53,Troubleshooting,Jamshedpur,4
+53,Troubleshooting,Chennai,4
+7,Hardware Issue,Mumbai,4
+13,Error Message,Mysore,4
+52,Troubleshooting,Udaipur,4
+52,Troubleshooting,Vijayawada,4
+14,Hardware Issue,Kolkata,4
+14,Hardware Issue,Kanpur,4
+53,Troubleshooting,Amritsar,4
+14,Hardware Issue,Guwahati,4
+14,Hardware Issue,Dehradun,4
+14,Hardware Issue,Chandigarh,4
+53,Troubleshooting,Bangalore,4
+13,Error Message,Pune,4
+13,Error Message,Mangalore,4
+12,Firmware Update Error,Belgaum,4
+13,Error Message,Ghaziabad,4
+13,Error Message,Ahmedabad,4
+13,Error Message,Agra,4
+12,Firmware Update Error,Patna,4
+12,Firmware Update Error,Mysore,4
+12,Firmware Update Error,Mohali,4
+12,Firmware Update Error,Kanpur,4
+53,Troubleshooting,Bhubaneswar,4
+12,Firmware Update Error,Indore,4
+12,Firmware Update Error,Gurgaon,4
+7,Hardware Issue,Nagpur,4
+7,Hardware Issue,Madurai,4
+14,Hardware Issue,Visakhapatnam,4
+1,Charging Issue,Warangal,4
+3,Guidance Request,Kochi,4
+3,Guidance Request,Jodhpur,4
+3,Guidance Request,Aurangabad,4
+2,Application Crash,Vijayawada,4
+2,Application Crash,Kochi,4
+2,Application Crash,Jamshedpur,4
+2,Application Crash,Chennai,4
+2,Application Crash,Chandigarh,4
+2,Application Crash,Ahmedabad,4
+2,Application Crash,Agra,4
+1,Charging Issue,Udaipur,4
+3,Guidance Request,Raipur,4
+1,Charging Issue,Siliguri,4
+1,Charging Issue,Noida,4
+1,Charging Issue,Mumbai,4
+1,Charging Issue,Jodhpur,4
+57,Hardware Issue,Raipur,4
+1,Charging Issue,Aurangabad,4
+0,Security Issue,Kanpur,4
+0,Security Issue,Bhubaneswar,4
+0,Security Issue,Bangalore,4
+0,Security Issue,Aurangabad,4
+3,Guidance Request,Nagpur,4
+57,Hardware Issue,Chennai,4
+55,Network Issue,Mangalore,4
+6,Battery Life Issue,Jaipur,4
+55,Network Issue,Nagpur,4
+7,Hardware Issue,Chennai,4
+7,Hardware Issue,Ahmedabad,4
+6,Battery Life Issue,Warangal,4
+6,Battery Life Issue,Vijayawada,4
+6,Battery Life Issue,Tiruchirappalli,4
+55,Network Issue,Udaipur,4
+6,Battery Life Issue,Salem,4
+6,Battery Life Issue,Madurai,4
+6,Battery Life Issue,Lucknow,4
+6,Battery Life Issue,Hyderabad,4
+4,Software Issue,Coimbatore,4
+6,Battery Life Issue,Aurangabad,4
+5,Factory Reset,Tiruchirappalli,4
+5,Factory Reset,Hyderabad,4
+5,Factory Reset,Gwalior,4
+5,Factory Reset,Chandigarh,4
+4,Software Issue,Pune,4
+56,Hardware Issue,Surat,4
+57,Hardware Issue,Agra,4
+4,Software Issue,Kanpur,4
+4,Software Issue,Ghaziabad,4
+52,Troubleshooting,Ranchi,4
+35,Security Issue,Nagpur,4
+52,Troubleshooting,Bhopal,4
+52,Troubleshooting,Faridabad,3
+41,Guidance Request,Bangalore,3
+28,Security Issue,Dehradun,3
+55,Network Issue,Jaipur,3
+41,Guidance Request,Amritsar,3
+16,Hardware Issue,Bangalore,3
+28,Security Issue,Bhubaneswar,3
+7,Hardware Issue,Lucknow,3
+33,Troubleshooting,Jaipur,3
+2,Application Crash,Jaipur,3
+28,Security Issue,Amritsar,3
+2,Application Crash,Kanpur,3
+51,Software Issue,Belgaum,3
+51,Software Issue,Mysore,3
+16,Hardware Issue,Nagpur,3
+16,Hardware Issue,Belgaum,3
+33,Troubleshooting,Lucknow,3
+7,Hardware Issue,Patna,3
+16,Hardware Issue,Mohali,3
+41,Guidance Request,Delhi,3
+7,Hardware Issue,Jodhpur,3
+28,Security Issue,Ghaziabad,3
+16,Hardware Issue,Surat,3
+16,Hardware Issue,Pune,3
+28,Security Issue,Ranchi,3
+7,Hardware Issue,Belgaum,3
+28,Security Issue,Patna,3
+28,Security Issue,Noida,3
+51,Software Issue,Dehradun,3
+7,Hardware Issue,Coimbatore,3
+33,Troubleshooting,Dehradun,3
+3,Guidance Request,Indore,3
+28,Security Issue,Mangalore,3
+7,Hardware Issue,Faridabad,3
+40,Recovering Issue,Siliguri,3
+3,Guidance Request,Gurgaon,3
+7,Hardware Issue,Gwalior,3
+28,Security Issue,Kanpur,3
+16,Hardware Issue,Raipur,3
+40,Recovering Issue,Vijayawada,3
+28,Security Issue,Jaipur,3
+51,Software Issue,Chennai,3
+28,Security Issue,Hubli,3
+41,Guidance Request,Faridabad,3
+33,Troubleshooting,Mangalore,3
+1,Charging Issue,Visakhapatnam,3
+52,Troubleshooting,Hyderabad,3
+25,Security Issue,Surat,3
+42,Configuration Issue,Agra,3
+42,Configuration Issue,Ahmedabad,3
+8,Unresolved Issue,Mangalore,3
+42,Configuration Issue,Aurangabad,3
+42,Configuration Issue,Belgaum,3
+8,Unresolved Issue,Raipur,3
+31,Productivity Issue,Kolkata,3
+1,Charging Issue,Jamshedpur,3
+42,Configuration Issue,Chennai,3
+1,Charging Issue,Jaipur,3
+55,Network Issue,Bhopal,3
+42,Configuration Issue,Delhi,3
+55,Network Issue,Ahmedabad,3
+42,Configuration Issue,Faridabad,3
+1,Charging Issue,Indore,3
+38,Hardware Issue,Guwahati,3
+38,Hardware Issue,Gurgaon,3
+25,Security Issue,Ghaziabad,3
+1,Charging Issue,Kochi,3
+8,Unresolved Issue,Jodhpur,3
+8,Unresolved Issue,Gwalior,3
+17,Network Issue,Surat,3
+27,Network Issue,Dehradun,3
+1,Charging Issue,Vadodara,3
+7,Hardware Issue,Siliguri,3
+33,Troubleshooting,Nagpur,3
+57,Hardware Issue,Guwahati,3
+16,Hardware Issue,Chandigarh,3
+1,Charging Issue,Raipur,3
+51,Software Issue,Vadodara,3
+41,Guidance Request,Mohali,3
+1,Charging Issue,Kolkata,3
+41,Guidance Request,Mumbai,3
+55,Network Issue,Ghaziabad,3
+41,Guidance Request,Noida,3
+8,Unresolved Issue,Ahmedabad,3
+41,Guidance Request,Raipur,3
+8,Unresolved Issue,Aurangabad,3
+1,Charging Issue,Mohali,3
+41,Guidance Request,Siliguri,3
+16,Hardware Issue,Siliguri,3
+7,Hardware Issue,Agra,3
+38,Hardware Issue,Faridabad,3
+4,Software Issue,Bhubaneswar,3
+30,Recovering Issue,Visakhapatnam,3
+4,Software Issue,Guwahati,3
+4,Software Issue,Gurgaon,3
+31,Productivity Issue,Ranchi,3
+31,Productivity Issue,Salem,3
+39,Recovering Issue,Nagpur,3
+52,Troubleshooting,Amritsar,3
+38,Hardware Issue,Vadodara,3
+17,Network Issue,Bangalore,3
+31,Productivity Issue,Tiruchirappalli,3
+51,Software Issue,Jamshedpur,3
+4,Software Issue,Dehradun,3
+51,Software Issue,Mangalore,3
+5,Factory Reset,Hubli,3
+38,Hardware Issue,Ranchi,3
+57,Hardware Issue,Bhubaneswar,3
+16,Hardware Issue,Tiruchirappalli,3
+38,Hardware Issue,Noida,3
+40,Recovering Issue,Bhubaneswar,3
+39,Recovering Issue,Agra,3
+5,Factory Reset,Amritsar,3
+4,Software Issue,Warangal,3
+52,Troubleshooting,Aurangabad,3
+39,Recovering Issue,Aurangabad,3
+4,Software Issue,Madurai,3
+31,Productivity Issue,Lucknow,3
+31,Productivity Issue,Indore,3
+31,Productivity Issue,Madurai,3
+39,Recovering Issue,Amritsar,3
+39,Recovering Issue,Chandigarh,3
+4,Software Issue,Nagpur,3
+4,Software Issue,Ranchi,3
+57,Hardware Issue,Bangalore,3
+51,Software Issue,Lucknow,3
+4,Software Issue,Surat,3
+31,Productivity Issue,Chandigarh,3
+31,Productivity Issue,Bhubaneswar,3
+39,Recovering Issue,Faridabad,3
+4,Software Issue,Thiruvananthapuram,3
+4,Software Issue,Udaipur,3
+4,Software Issue,Indore,3
+40,Recovering Issue,Ghaziabad,3
+38,Hardware Issue,Mysore,3
+51,Software Issue,Ghaziabad,3
+29,Hardware Issue,Vijayawada,3
+40,Recovering Issue,Jodhpur,3
+29,Hardware Issue,Guwahati,3
+6,Battery Life Issue,Pune,3
+38,Hardware Issue,Jaipur,3
+17,Network Issue,Hubli,3
+4,Software Issue,Aurangabad,3
+38,Hardware Issue,Indore,3
+40,Recovering Issue,Madurai,3
+52,Troubleshooting,Coimbatore,3
+6,Battery Life Issue,Udaipur,3
+29,Hardware Issue,Belgaum,3
+29,Hardware Issue,Bangalore,3
+40,Recovering Issue,Mohali,3
+6,Battery Life Issue,Vadodara,3
+29,Hardware Issue,Agra,3
+28,Security Issue,Warangal,3
+28,Security Issue,Visakhapatnam,3
+3,Guidance Request,Thiruvananthapuram,3
+28,Security Issue,Tiruchirappalli,3
+51,Software Issue,Gwalior,3
+32,Recovering Issue,Nashik,3
+29,Hardware Issue,Jamshedpur,3
+6,Battery Life Issue,Dehradun,3
+51,Software Issue,Jaipur,3
+5,Factory Reset,Kolkata,3
+29,Hardware Issue,Tiruchirappalli,3
+17,Network Issue,Dehradun,3
+29,Hardware Issue,Surat,3
+5,Factory Reset,Vijayawada,3
+4,Software Issue,Bhopal,3
+6,Battery Life Issue,Bhopal,3
+6,Battery Life Issue,Ghaziabad,3
+38,Hardware Issue,Jodhpur,3
+29,Hardware Issue,Nagpur,3
+56,Hardware Issue,Jaipur,3
+6,Battery Life Issue,Guwahati,3
+6,Battery Life Issue,Hubli,3
+29,Hardware Issue,Madurai,3
+29,Hardware Issue,Lucknow,3
+17,Network Issue,Faridabad,3
+51,Software Issue,Hyderabad,3
+34,Recovering Issue,Bangalore,3
+31,Productivity Issue,Kanpur,3
+47,Recovering Issue,Coimbatore,3
+13,Error Message,Raipur,3
+52,Troubleshooting,Patna,3
+13,Error Message,Gwalior,3
+42,Configuration Issue,Indore,3
+57,Hardware Issue,Siliguri,3
+52,Troubleshooting,Pune,3
+44,Software Issue,Indore,3
+47,Recovering Issue,Bhubaneswar,3
+14,Hardware Issue,Agra,3
+47,Recovering Issue,Hubli,3
+53,Troubleshooting,Belgaum,3
+14,Hardware Issue,Aurangabad,3
+35,Security Issue,Indore,3
+14,Hardware Issue,Bhopal,3
+14,Hardware Issue,Bhubaneswar,3
+1,Charging Issue,Bangalore,3
+14,Hardware Issue,Coimbatore,3
+36,Recovering Issue,Jaipur,3
+53,Troubleshooting,Bhopal,3
+44,Software Issue,Gwalior,3
+47,Recovering Issue,Udaipur,3
+22,Network Issue,Coimbatore,3
+11,Software Issue,Ranchi,3
+11,Software Issue,Siliguri,3
+44,Software Issue,Mysore,3
+53,Troubleshooting,Dehradun,3
+35,Security Issue,Siliguri,3
+11,Software Issue,Warangal,3
+44,Software Issue,Mohali,3
+12,Firmware Update Error,Vijayawada,3
+44,Software Issue,Mangalore,3
+57,Hardware Issue,Patna,3
+47,Recovering Issue,Kolkata,3
+44,Software Issue,Kolkata,3
+16,Hardware Issue,Kanpur,3
+47,Recovering Issue,Jaipur,3
+52,Troubleshooting,Noida,3
+44,Software Issue,Hyderabad,3
+42,Configuration Issue,Tiruchirappalli,3
+53,Troubleshooting,Indore,3
+52,Troubleshooting,Visakhapatnam,3
+52,Troubleshooting,Jamshedpur,3
+22,Network Issue,Kochi,3
+22,Network Issue,Kanpur,3
+46,Recovering Issue,Nagpur,3
+14,Hardware Issue,Surat,3
+57,Hardware Issue,Vadodara,3
+0,Security Issue,Vadodara,3
+44,Software Issue,Chandigarh,3
+22,Network Issue,Madurai,3
+14,Hardware Issue,Mohali,3
+14,Hardware Issue,Mumbai,3
+22,Network Issue,Guwahati,3
+44,Software Issue,Ghaziabad,3
+35,Security Issue,Gurgaon,3
+22,Network Issue,Faridabad,3
+22,Network Issue,Delhi,3
+57,Hardware Issue,Tiruchirappalli,3
+44,Software Issue,Amritsar,3
+42,Configuration Issue,Udaipur,3
+22,Network Issue,Ranchi,3
+22,Network Issue,Vadodara,3
+42,Configuration Issue,Visakhapatnam,3
+14,Hardware Issue,Delhi,3
+22,Network Issue,Thiruvananthapuram,3
+22,Network Issue,Surat,3
+53,Troubleshooting,Aurangabad,3
+47,Recovering Issue,Agra,3
+52,Troubleshooting,Salem,3
+14,Hardware Issue,Jodhpur,3
+52,Troubleshooting,Jaipur,3
+53,Troubleshooting,Ahmedabad,3
+35,Security Issue,Chennai,3
+14,Hardware Issue,Hyderabad,3
+14,Hardware Issue,Jamshedpur,3
+35,Security Issue,Hubli,3
+52,Troubleshooting,Surat,3
+44,Software Issue,Nashik,3
+35,Security Issue,Guwahati,3
+47,Recovering Issue,Warangal,3
+42,Configuration Issue,Mysore,3
+24,Application Issue,Noida,3
+1,Charging Issue,Gurgaon,3
+24,Application Issue,Nagpur,3
+1,Charging Issue,Ghaziabad,3
+51,Software Issue,Raipur,3
+24,Application Issue,Mumbai,3
+57,Hardware Issue,Jamshedpur,3
+38,Hardware Issue,Aurangabad,3
+53,Troubleshooting,Raipur,3
+49,Hardware Issue,Kanpur,3
+44,Software Issue,Visakhapatnam,3
+42,Configuration Issue,Noida,3
+10,Critical Assistance Needed,Belgaum,3
+34,Recovering Issue,Indore,3
+34,Recovering Issue,Jaipur,3
+48,Software Issue,Chandigarh,3
+53,Troubleshooting,Patna,3
+24,Application Issue,Raipur,3
+34,Recovering Issue,Jamshedpur,3
+45,Software Issue,Nashik,3
+25,Security Issue,Bhubaneswar,3
+34,Recovering Issue,Bhubaneswar,3
+42,Configuration Issue,Kanpur,3
+42,Configuration Issue,Kochi,3
+25,Security Issue,Agra,3
+24,Application Issue,Warangal,3
+24,Application Issue,Visakhapatnam,3
+1,Charging Issue,Hyderabad,3
+24,Application Issue,Ranchi,3
+45,Software Issue,Nagpur,3
+24,Application Issue,Tiruchirappalli,3
+50,Software Issue,Chandigarh,3
+24,Application Issue,Surat,3
+53,Troubleshooting,Ranchi,3
+16,Hardware Issue,Ghaziabad,3
+24,Application Issue,Salem,3
+24,Application Issue,Jaipur,3
+42,Configuration Issue,Pune,3
+42,Configuration Issue,Ranchi,3
+24,Application Issue,Aurangabad,3
+11,Software Issue,Belgaum,3
+52,Troubleshooting,Kochi,3
+11,Software Issue,Coimbatore,3
+34,Recovering Issue,Nashik,3
+11,Software Issue,Ghaziabad,3
+48,Software Issue,Faridabad,3
+35,Security Issue,Lucknow,3
+53,Troubleshooting,Kanpur,3
+11,Software Issue,Jaipur,3
+11,Software Issue,Jamshedpur,3
+11,Software Issue,Jodhpur,3
+11,Software Issue,Kanpur,3
+0,Security Issue,Kochi,3
+35,Security Issue,Kochi,3
+11,Software Issue,Madurai,3
+0,Security Issue,Mangalore,3
+44,Software Issue,Noida,3
+52,Troubleshooting,Jodhpur,3
+24,Application Issue,Amritsar,3
+35,Security Issue,Raipur,3
+24,Application Issue,Guwahati,3
+11,Software Issue,Aurangabad,3
+48,Software Issue,Ranchi,3
+10,Critical Assistance Needed,Hubli,3
+34,Recovering Issue,Madurai,3
+10,Critical Assistance Needed,Salem,3
+16,Hardware Issue,Faridabad,3
+24,Application Issue,Delhi,3
+42,Configuration Issue,Thiruvananthapuram,3
+38,Hardware Issue,Amritsar,3
+24,Application Issue,Gwalior,3
+35,Security Issue,Thiruvananthapuram,2
+35,Security Issue,Tiruchirappalli,2
+57,Hardware Issue,Ahmedabad,2
+39,Recovering Issue,Ahmedabad,2
+57,Hardware Issue,Bhopal,2
+51,Software Issue,Pune,2
+35,Security Issue,Surat,2
+38,Hardware Issue,Surat,2
+57,Hardware Issue,Amritsar,2
+57,Hardware Issue,Visakhapatnam,2
+38,Hardware Issue,Delhi,2
+38,Hardware Issue,Pune,2
+38,Hardware Issue,Nashik,2
+57,Hardware Issue,Ghaziabad,2
+57,Hardware Issue,Gurgaon,2
+51,Software Issue,Mohali,2
+37,Hardware Issue,Bangalore,2
+37,Hardware Issue,Bhubaneswar,2
+37,Hardware Issue,Hubli,2
+37,Hardware Issue,Noida,2
+51,Software Issue,Nashik,2
+37,Hardware Issue,Patna,2
+57,Hardware Issue,Mangalore,2
+38,Hardware Issue,Ahmedabad,2
+51,Software Issue,Vijayawada,2
+57,Hardware Issue,Gwalior,2
+57,Hardware Issue,Hubli,2
+51,Software Issue,Patna,2
+57,Hardware Issue,Hyderabad,2
+57,Hardware Issue,Indore,2
+57,Hardware Issue,Jaipur,2
+38,Hardware Issue,Dehradun,2
+36,Recovering Issue,Warangal,2
+36,Recovering Issue,Pune,2
+36,Recovering Issue,Nagpur,2
+57,Hardware Issue,Dehradun,2
+35,Security Issue,Vijayawada,2
+38,Hardware Issue,Mumbai,2
+38,Hardware Issue,Lucknow,2
+51,Software Issue,Ranchi,2
+38,Hardware Issue,Kolkata,2
+38,Hardware Issue,Kanpur,2
+38,Hardware Issue,Jamshedpur,2
+57,Hardware Issue,Coimbatore,2
+36,Recovering Issue,Agra,2
+36,Recovering Issue,Madurai,2
+36,Recovering Issue,Bhopal,2
+57,Hardware Issue,Faridabad,2
+38,Hardware Issue,Hyderabad,2
+36,Recovering Issue,Hyderabad,2
+52,Troubleshooting,Agra,2
+51,Software Issue,Warangal,2
+57,Hardware Issue,Mohali,2
+36,Recovering Issue,Kolkata,2
+51,Software Issue,Udaipur,2
+46,Recovering Issue,Amritsar,2
+51,Software Issue,Kolkata,2
+49,Hardware Issue,Chandigarh,2
+42,Configuration Issue,Mohali,2
+53,Troubleshooting,Noida,2
+49,Hardware Issue,Surat,2
+52,Troubleshooting,Indore,2
+49,Hardware Issue,Jodhpur,2
+49,Hardware Issue,Guwahati,2
+49,Hardware Issue,Chennai,2
+42,Configuration Issue,Siliguri,2
+53,Troubleshooting,Gurgaon,2
+49,Hardware Issue,Bhubaneswar,2
+48,Software Issue,Warangal,2
+53,Troubleshooting,Mumbai,2
+48,Software Issue,Jodhpur,2
+48,Software Issue,Jaipur,2
+53,Troubleshooting,Kochi,2
+48,Software Issue,Dehradun,2
+53,Troubleshooting,Tiruchirappalli,2
+53,Troubleshooting,Udaipur,2
+42,Configuration Issue,Kolkata,2
+53,Troubleshooting,Vadodara,2
+41,Guidance Request,Patna,2
+55,Network Issue,Faridabad,2
+41,Guidance Request,Surat,2
+41,Guidance Request,Vadodara,2
+41,Guidance Request,Warangal,2
+50,Software Issue,Gwalior,2
+55,Network Issue,Dehradun,2
+55,Network Issue,Coimbatore,2
+42,Configuration Issue,Coimbatore,2
+54,Network Issue,Vadodara,2
+54,Network Issue,Gwalior,2
+42,Configuration Issue,Guwahati,2
+54,Network Issue,Delhi,2
+42,Configuration Issue,Hubli,2
+53,Troubleshooting,Vijayawada,2
+53,Troubleshooting,Jodhpur,2
+53,Troubleshooting,Faridabad,2
+56,Hardware Issue,Vadodara,2
+52,Troubleshooting,Mangalore,2
+44,Software Issue,Delhi,2
+52,Troubleshooting,Siliguri,2
+46,Recovering Issue,Gurgaon,2
+46,Recovering Issue,Dehradun,2
+52,Troubleshooting,Nashik,2
+52,Troubleshooting,Nagpur,2
+52,Troubleshooting,Mysore,2
+44,Software Issue,Pune,2
+47,Recovering Issue,Vijayawada,2
+52,Troubleshooting,Lucknow,2
+52,Troubleshooting,Kolkata,2
+44,Software Issue,Siliguri,2
+44,Software Issue,Surat,2
+44,Software Issue,Tiruchirappalli,2
+44,Software Issue,Warangal,2
+45,Software Issue,Jodhpur,2
+46,Recovering Issue,Madurai,2
+52,Troubleshooting,Vadodara,2
+46,Recovering Issue,Mysore,2
+44,Software Issue,Bhopal,2
+47,Recovering Issue,Tiruchirappalli,2
+47,Recovering Issue,Mumbai,2
+47,Recovering Issue,Mohali,2
+47,Recovering Issue,Lucknow,2
+47,Recovering Issue,Jamshedpur,2
+47,Recovering Issue,Delhi,2
+47,Recovering Issue,Dehradun,2
+47,Recovering Issue,Chandigarh,2
+47,Recovering Issue,Bhopal,2
+47,Recovering Issue,Bangalore,2
+47,Recovering Issue,Amritsar,2
+43,Software Issue,Delhi,2
+43,Software Issue,Guwahati,2
+44,Software Issue,Aurangabad,2
+44,Software Issue,Bangalore,2
+41,Guidance Request,Nagpur,2
+50,Software Issue,Madurai,2
+50,Software Issue,Nashik,2
+40,Recovering Issue,Gurgaon,2
+39,Recovering Issue,Visakhapatnam,2
+40,Recovering Issue,Agra,2
+40,Recovering Issue,Ahmedabad,2
+40,Recovering Issue,Amritsar,2
+40,Recovering Issue,Aurangabad,2
+40,Recovering Issue,Belgaum,2
+40,Recovering Issue,Dehradun,2
+40,Recovering Issue,Guwahati,2
+55,Network Issue,Gurgaon,2
+40,Recovering Issue,Gwalior,2
+40,Recovering Issue,Hubli,2
+56,Hardware Issue,Kochi,2
+56,Hardware Issue,Ghaziabad,2
+56,Hardware Issue,Faridabad,2
+51,Software Issue,Hubli,2
+40,Recovering Issue,Indore,2
+39,Recovering Issue,Vijayawada,2
+39,Recovering Issue,Vadodara,2
+39,Recovering Issue,Ranchi,2
+39,Recovering Issue,Raipur,2
+39,Recovering Issue,Belgaum,2
+39,Recovering Issue,Bhopal,2
+56,Hardware Issue,Thiruvananthapuram,2
+56,Hardware Issue,Nagpur,2
+52,Troubleshooting,Bangalore,2
+39,Recovering Issue,Coimbatore,2
+56,Hardware Issue,Mohali,2
+56,Hardware Issue,Mangalore,2
+39,Recovering Issue,Hyderabad,2
+39,Recovering Issue,Kanpur,2
+39,Recovering Issue,Kolkata,2
+39,Recovering Issue,Mangalore,2
+39,Recovering Issue,Mysore,2
+39,Recovering Issue,Noida,2
+39,Recovering Issue,Patna,2
+56,Hardware Issue,Amritsar,2
+55,Network Issue,Vadodara,2
+40,Recovering Issue,Kanpur,2
+55,Network Issue,Jodhpur,2
+51,Software Issue,Bhubaneswar,2
+55,Network Issue,Indore,2
+41,Guidance Request,Belgaum,2
+51,Software Issue,Bangalore,2
+51,Software Issue,Aurangabad,2
+41,Guidance Request,Chandigarh,2
+41,Guidance Request,Chennai,2
+52,Troubleshooting,Gwalior,2
+41,Guidance Request,Ghaziabad,2
+41,Guidance Request,Gurgaon,2
+41,Guidance Request,Hubli,2
+41,Guidance Request,Hyderabad,2
+55,Network Issue,Gwalior,2
+41,Guidance Request,Jaipur,2
+41,Guidance Request,Kanpur,2
+41,Guidance Request,Aurangabad,2
+55,Network Issue,Kanpur,2
+40,Recovering Issue,Kolkata,2
+40,Recovering Issue,Visakhapatnam,2
+40,Recovering Issue,Lucknow,2
+51,Software Issue,Guwahati,2
+52,Troubleshooting,Dehradun,2
+55,Network Issue,Tiruchirappalli,2
+40,Recovering Issue,Nagpur,2
+52,Troubleshooting,Delhi,2
+55,Network Issue,Surat,2
+55,Network Issue,Raipur,2
+55,Network Issue,Pune,2
+45,Software Issue,Noida,2
+40,Recovering Issue,Ranchi,2
+55,Network Issue,Mumbai,2
+40,Recovering Issue,Tiruchirappalli,2
+55,Network Issue,Mohali,2
+55,Network Issue,Kolkata,2
+41,Guidance Request,Madurai,2
+57,Hardware Issue,Warangal,2
+27,Network Issue,Belgaum,2
+7,Hardware Issue,Guwahati,2
+29,Hardware Issue,Faridabad,2
+9,Urgent Support Request,Ghaziabad,2
+29,Hardware Issue,Chandigarh,2
+9,Urgent Support Request,Indore,2
+28,Security Issue,Udaipur,2
+17,Network Issue,Aurangabad,2
+28,Security Issue,Mysore,2
+16,Hardware Issue,Visakhapatnam,2
+28,Security Issue,Lucknow,2
+16,Hardware Issue,Udaipur,2
+28,Security Issue,Jodhpur,2
+9,Urgent Support Request,Surat,2
+22,Network Issue,Belgaum,2
+28,Security Issue,Jamshedpur,2
+9,Urgent Support Request,Udaipur,2
+10,Critical Assistance Needed,Ghaziabad,2
+28,Security Issue,Faridabad,2
+28,Security Issue,Delhi,2
+28,Security Issue,Chennai,2
+28,Security Issue,Chandigarh,2
+28,Security Issue,Aurangabad,2
+16,Hardware Issue,Patna,2
+11,Software Issue,Bangalore,2
+11,Software Issue,Delhi,2
+16,Hardware Issue,Mumbai,2
+27,Network Issue,Salem,2
+11,Software Issue,Gwalior,2
+29,Hardware Issue,Gwalior,2
+9,Urgent Support Request,Dehradun,2
+21,Network Issue,Mangalore,2
+7,Hardware Issue,Vadodara,2
+7,Hardware Issue,Hyderabad,2
+31,Productivity Issue,Agra,2
+7,Hardware Issue,Indore,2
+17,Network Issue,Siliguri,2
+17,Network Issue,Salem,2
+7,Hardware Issue,Kochi,2
+30,Recovering Issue,Udaipur,2
+7,Hardware Issue,Mohali,2
+20,Security Issue,Pune,2
+7,Hardware Issue,Surat,2
+30,Recovering Issue,Surat,2
+7,Hardware Issue,Thiruvananthapuram,2
+8,Unresolved Issue,Dehradun,2
+29,Hardware Issue,Kolkata,2
+22,Network Issue,Warangal,2
+9,Urgent Support Request,Amritsar,2
+17,Network Issue,Nagpur,2
+21,Network Issue,Agra,2
+21,Network Issue,Chandigarh,2
+17,Network Issue,Kochi,2
+17,Network Issue,Jodhpur,2
+21,Network Issue,Jamshedpur,2
+30,Recovering Issue,Agra,2
+29,Hardware Issue,Warangal,2
+29,Hardware Issue,Visakhapatnam,2
+29,Hardware Issue,Siliguri,2
+11,Software Issue,Indore,2
+11,Software Issue,Lucknow,2
+11,Software Issue,Mohali,2
+15,Network Issue,Gwalior,2
+15,Network Issue,Aurangabad,2
+25,Security Issue,Patna,2
+16,Hardware Issue,Dehradun,2
+25,Security Issue,Madurai,2
+16,Hardware Issue,Chennai,2
+25,Security Issue,Kanpur,2
+25,Security Issue,Jodhpur,2
+25,Security Issue,Jaipur,2
+25,Security Issue,Hyderabad,2
+25,Security Issue,Gwalior,2
+25,Security Issue,Faridabad,2
+16,Hardware Issue,Amritsar,2
+16,Hardware Issue,Ahmedabad,2
+14,Hardware Issue,Vadodara,2
+15,Network Issue,Jodhpur,2
+25,Security Issue,Ahmedabad,2
+24,Application Issue,Vijayawada,2
+22,Network Issue,Noida,2
+24,Application Issue,Nashik,2
+24,Application Issue,Mohali,2
+24,Application Issue,Kolkata,2
+24,Application Issue,Indore,2
+15,Network Issue,Pune,2
+22,Network Issue,Udaipur,2
+15,Network Issue,Tiruchirappalli,2
+15,Network Issue,Thiruvananthapuram,2
+15,Network Issue,Ahmedabad,2
+14,Hardware Issue,Udaipur,2
+11,Software Issue,Mysore,2
+12,Firmware Update Error,Visakhapatnam,2
+16,Hardware Issue,Kolkata,2
+18,Network Issue,Visakhapatnam,2
+11,Software Issue,Nashik,2
+11,Software Issue,Noida,2
+22,Network Issue,Hyderabad,2
+11,Software Issue,Raipur,2
+22,Network Issue,Jaipur,2
+11,Software Issue,Thiruvananthapuram,2
+16,Hardware Issue,Indore,2
+11,Software Issue,Vijayawada,2
+26,Recovering Issue,Hyderabad,2
+12,Firmware Update Error,Jamshedpur,2
+22,Network Issue,Lucknow,2
+14,Hardware Issue,Tiruchirappalli,2
+14,Hardware Issue,Belgaum,2
+26,Recovering Issue,Faridabad,2
+22,Network Issue,Mangalore,2
+14,Hardware Issue,Gwalior,2
+14,Hardware Issue,Lucknow,2
+26,Recovering Issue,Belgaum,2
+22,Network Issue,Mumbai,2
+14,Hardware Issue,Mangalore,2
+14,Hardware Issue,Nashik,2
+14,Hardware Issue,Noida,2
+25,Security Issue,Vijayawada,2
+14,Hardware Issue,Siliguri,2
+7,Hardware Issue,Hubli,2
+22,Network Issue,Visakhapatnam,2
+17,Network Issue,Udaipur,2
+34,Recovering Issue,Chandigarh,2
+34,Recovering Issue,Belgaum,2
+34,Recovering Issue,Udaipur,2
+1,Charging Issue,Coimbatore,2
+33,Troubleshooting,Belgaum,2
+33,Troubleshooting,Aurangabad,2
+1,Charging Issue,Chennai,2
+35,Security Issue,Amritsar,2
+35,Security Issue,Nashik,2
+6,Battery Life Issue,Gwalior,2
+18,Network Issue,Aurangabad,2
+35,Security Issue,Aurangabad,2
+35,Security Issue,Bangalore,2
+32,Recovering Issue,Kochi,2
+20,Security Issue,Kochi,2
+32,Recovering Issue,Jaipur,2
+32,Recovering Issue,Indore,2
+18,Network Issue,Nashik,2
+6,Battery Life Issue,Ahmedabad,2
+18,Network Issue,Bhubaneswar,2
+18,Network Issue,Noida,2
+1,Charging Issue,Delhi,2
+4,Software Issue,Chennai,2
+4,Software Issue,Delhi,2
+4,Software Issue,Gwalior,2
+19,Hardware Issue,Mohali,2
+4,Software Issue,Kochi,2
+18,Network Issue,Jamshedpur,2
+4,Software Issue,Mohali,2
+3,Guidance Request,Ahmedabad,2
+4,Software Issue,Mysore,2
+1,Charging Issue,Thiruvananthapuram,2
+1,Charging Issue,Surat,2
+7,Hardware Issue,Dehradun,2
+34,Recovering Issue,Thiruvananthapuram,2
+34,Recovering Issue,Guwahati,2
+34,Recovering Issue,Ghaziabad,2
+1,Charging Issue,Gwalior,2
+4,Software Issue,Patna,2
+1,Charging Issue,Bhubaneswar,2
+4,Software Issue,Chandigarh,2
+19,Hardware Issue,Dehradun,2
+1,Charging Issue,Amritsar,2
+31,Productivity Issue,Surat,2
+7,Hardware Issue,Amritsar,2
+1,Charging Issue,Ahmedabad,2
+31,Productivity Issue,Mysore,2
+31,Productivity Issue,Mohali,2
+31,Productivity Issue,Vadodara,2
+31,Productivity Issue,Jodhpur,2
+35,Security Issue,Hyderabad,2
+35,Security Issue,Gwalior,2
+31,Productivity Issue,Hyderabad,2
+6,Battery Life Issue,Surat,2
+31,Productivity Issue,Raipur,2
+7,Hardware Issue,Aurangabad,2
+31,Productivity Issue,Siliguri,2
+35,Security Issue,Ghaziabad,2
+0,Security Issue,Tiruchirappalli,2
+20,Security Issue,Mohali,2
+7,Hardware Issue,Bhopal,2
+31,Productivity Issue,Coimbatore,2
+35,Security Issue,Kolkata,2
+35,Security Issue,Madurai,2
+35,Security Issue,Mangalore,2
+32,Recovering Issue,Belgaum,2
+31,Productivity Issue,Visakhapatnam,2
+1,Charging Issue,Bhopal,2
+15,Network Issue,Udaipur,1
+52,Troubleshooting,Chennai,1
+48,Software Issue,Pune,1
+48,Software Issue,Kolkata,1
+48,Software Issue,Lucknow,1
+51,Software Issue,Salem,1
+48,Software Issue,Tiruchirappalli,1
+48,Software Issue,Surat,1
+48,Software Issue,Siliguri,1
+18,Network Issue,Kanpur,1
+16,Hardware Issue,Aurangabad,1
+15,Network Issue,Vadodara,1
+48,Software Issue,Kochi,1
+52,Troubleshooting,Bhubaneswar,1
+18,Network Issue,Pune,1
+48,Software Issue,Delhi,1
+48,Software Issue,Guwahati,1
+52,Troubleshooting,Ahmedabad,1
+48,Software Issue,Gwalior,1
+48,Software Issue,Belgaum,1
+16,Hardware Issue,Delhi,1
+48,Software Issue,Bangalore,1
+16,Hardware Issue,Bhopal,1
+48,Software Issue,Hyderabad,1
+51,Software Issue,Tiruchirappalli,1
+15,Network Issue,Warangal,1
+18,Network Issue,Salem,1
+15,Network Issue,Visakhapatnam,1
+51,Software Issue,Thiruvananthapuram,1
+15,Network Issue,Vijayawada,1
+18,Network Issue,Mysore,1
+18,Network Issue,Mangalore,1
+51,Software Issue,Siliguri,1
+48,Software Issue,Kanpur,1
+51,Software Issue,Visakhapatnam,1
+17,Network Issue,Thiruvananthapuram,1
+18,Network Issue,Chandigarh,1
+48,Software Issue,Vijayawada,1
+17,Network Issue,Mysore,1
+49,Hardware Issue,Vadodara,1
+49,Hardware Issue,Visakhapatnam,1
+17,Network Issue,Gwalior,1
+49,Hardware Issue,Warangal,1
+17,Network Issue,Indore,1
+17,Network Issue,Jaipur,1
+50,Software Issue,Ahmedabad,1
+50,Software Issue,Bhopal,1
+17,Network Issue,Lucknow,1
+17,Network Issue,Madurai,1
+17,Network Issue,Mohali,1
+17,Network Issue,Mumbai,1
+51,Software Issue,Bhopal,1
+17,Network Issue,Nashik,1
+17,Network Issue,Gurgaon,1
+17,Network Issue,Pune,1
+17,Network Issue,Raipur,1
+17,Network Issue,Tiruchirappalli,1
+50,Software Issue,Vadodara,1
+50,Software Issue,Udaipur,1
+50,Software Issue,Tiruchirappalli,1
+50,Software Issue,Thiruvananthapuram,1
+50,Software Issue,Dehradun,1
+50,Software Issue,Siliguri,1
+50,Software Issue,Kochi,1
+50,Software Issue,Faridabad,1
+50,Software Issue,Kanpur,1
+50,Software Issue,Ghaziabad,1
+49,Hardware Issue,Tiruchirappalli,1
+17,Network Issue,Ghaziabad,1
+16,Hardware Issue,Jaipur,1
+49,Hardware Issue,Jamshedpur,1
+48,Software Issue,Visakhapatnam,1
+49,Hardware Issue,Agra,1
+49,Hardware Issue,Ahmedabad,1
+49,Hardware Issue,Amritsar,1
+18,Network Issue,Gurgaon,1
+18,Network Issue,Dehradun,1
+18,Network Issue,Chennai,1
+51,Software Issue,Noida,1
+49,Hardware Issue,Coimbatore,1
+49,Hardware Issue,Gurgaon,1
+51,Software Issue,Nagpur,1
+16,Hardware Issue,Nashik,1
+49,Hardware Issue,Jaipur,1
+18,Network Issue,Belgaum,1
+49,Hardware Issue,Salem,1
+49,Hardware Issue,Mangalore,1
+49,Hardware Issue,Mohali,1
+49,Hardware Issue,Mumbai,1
+51,Software Issue,Madurai,1
+49,Hardware Issue,Mysore,1
+49,Hardware Issue,Nagpur,1
+17,Network Issue,Agra,1
+51,Software Issue,Kanpur,1
+51,Software Issue,Jodhpur,1
+17,Network Issue,Belgaum,1
+49,Hardware Issue,Ranchi,1
+17,Network Issue,Chandigarh,1
+17,Network Issue,Delhi,1
+50,Software Issue,Warangal,1
+35,Security Issue,Noida,1
+15,Network Issue,Surat,1
+15,Network Issue,Siliguri,1
+6,Battery Life Issue,Mangalore,1
+56,Hardware Issue,Bhubaneswar,1
+56,Hardware Issue,Chandigarh,1
+56,Hardware Issue,Coimbatore,1
+56,Hardware Issue,Delhi,1
+6,Battery Life Issue,Kochi,1
+56,Hardware Issue,Gurgaon,1
+56,Hardware Issue,Guwahati,1
+56,Hardware Issue,Gwalior,1
+56,Hardware Issue,Hyderabad,1
+6,Battery Life Issue,Gurgaon,1
+56,Hardware Issue,Jodhpur,1
+56,Hardware Issue,Kolkata,1
+4,Software Issue,Visakhapatnam,1
+4,Software Issue,Vijayawada,1
+56,Hardware Issue,Ahmedabad,1
+55,Network Issue,Warangal,1
+55,Network Issue,Visakhapatnam,1
+55,Network Issue,Madurai,1
+55,Network Issue,Guwahati,1
+55,Network Issue,Hyderabad,1
+55,Network Issue,Jamshedpur,1
+7,Hardware Issue,Jamshedpur,1
+7,Hardware Issue,Jaipur,1
+55,Network Issue,Kochi,1
+55,Network Issue,Mysore,1
+55,Network Issue,Vijayawada,1
+55,Network Issue,Nashik,1
+55,Network Issue,Patna,1
+7,Hardware Issue,Chandigarh,1
+55,Network Issue,Siliguri,1
+6,Battery Life Issue,Visakhapatnam,1
+6,Battery Life Issue,Raipur,1
+56,Hardware Issue,Patna,1
+56,Hardware Issue,Pune,1
+56,Hardware Issue,Ranchi,1
+1,Charging Issue,Chandigarh,1
+57,Hardware Issue,Kanpur,1
+57,Hardware Issue,Kochi,1
+57,Hardware Issue,Madurai,1
+57,Hardware Issue,Mysore,1
+57,Hardware Issue,Nagpur,1
+57,Hardware Issue,Noida,1
+57,Hardware Issue,Pune,1
+1,Charging Issue,Kanpur,1
+57,Hardware Issue,Ranchi,1
+57,Hardware Issue,Salem,1
+57,Hardware Issue,Surat,1
+57,Hardware Issue,Thiruvananthapuram,1
+57,Hardware Issue,Udaipur,1
+57,Hardware Issue,Vijayawada,1
+1,Charging Issue,Dehradun,1
+1,Charging Issue,Madurai,1
+56,Hardware Issue,Salem,1
+4,Software Issue,Kolkata,1
+56,Hardware Issue,Siliguri,1
+4,Software Issue,Noida,1
+56,Hardware Issue,Tiruchirappalli,1
+56,Hardware Issue,Udaipur,1
+56,Hardware Issue,Vijayawada,1
+4,Software Issue,Lucknow,1
+57,Hardware Issue,Aurangabad,1
+1,Charging Issue,Nagpur,1
+57,Hardware Issue,Chandigarh,1
+4,Software Issue,Belgaum,1
+4,Software Issue,Ahmedabad,1
+57,Hardware Issue,Delhi,1
+4,Software Issue,Agra,1
+2,Application Crash,Udaipur,1
+55,Network Issue,Delhi,1
+8,Unresolved Issue,Siliguri,1
+8,Unresolved Issue,Udaipur,1
+14,Hardware Issue,Ahmedabad,1
+15,Network Issue,Bangalore,1
+15,Network Issue,Amritsar,1
+14,Hardware Issue,Thiruvananthapuram,1
+52,Troubleshooting,Warangal,1
+14,Hardware Issue,Hubli,1
+14,Hardware Issue,Faridabad,1
+11,Software Issue,Udaipur,1
+15,Network Issue,Chandigarh,1
+11,Software Issue,Tiruchirappalli,1
+11,Software Issue,Surat,1
+53,Troubleshooting,Guwahati,1
+11,Software Issue,Patna,1
+11,Software Issue,Nagpur,1
+11,Software Issue,Gurgaon,1
+15,Network Issue,Belgaum,1
+15,Network Issue,Coimbatore,1
+11,Software Issue,Bhopal,1
+15,Network Issue,Mangalore,1
+52,Troubleshooting,Ghaziabad,1
+15,Network Issue,Ranchi,1
+15,Network Issue,Patna,1
+15,Network Issue,Noida,1
+15,Network Issue,Mysore,1
+15,Network Issue,Mohali,1
+15,Network Issue,Kochi,1
+15,Network Issue,Dehradun,1
+15,Network Issue,Kanpur,1
+52,Troubleshooting,Kanpur,1
+15,Network Issue,Indore,1
+15,Network Issue,Hubli,1
+15,Network Issue,Gurgaon,1
+15,Network Issue,Faridabad,1
+53,Troubleshooting,Lucknow,1
+11,Software Issue,Ahmedabad,1
+55,Network Issue,Chandigarh,1
+54,Network Issue,Siliguri,1
+54,Network Issue,Lucknow,1
+54,Network Issue,Madurai,1
+54,Network Issue,Mumbai,1
+54,Network Issue,Nashik,1
+54,Network Issue,Patna,1
+54,Network Issue,Pune,1
+54,Network Issue,Surat,1
+9,Urgent Support Request,Chennai,1
+9,Urgent Support Request,Bhubaneswar,1
+54,Network Issue,Vijayawada,1
+9,Urgent Support Request,Bhopal,1
+55,Network Issue,Amritsar,1
+55,Network Issue,Aurangabad,1
+55,Network Issue,Belgaum,1
+54,Network Issue,Kochi,1
+54,Network Issue,Guwahati,1
+10,Critical Assistance Needed,Gwalior,1
+9,Urgent Support Request,Jodhpur,1
+9,Urgent Support Request,Thiruvananthapuram,1
+9,Urgent Support Request,Nashik,1
+9,Urgent Support Request,Mysore,1
+9,Urgent Support Request,Mumbai,1
+9,Urgent Support Request,Kochi,1
+9,Urgent Support Request,Kanpur,1
+9,Urgent Support Request,Jamshedpur,1
+9,Urgent Support Request,Coimbatore,1
+9,Urgent Support Request,Hubli,1
+9,Urgent Support Request,Faridabad,1
+53,Troubleshooting,Visakhapatnam,1
+54,Network Issue,Ahmedabad,1
+54,Network Issue,Amritsar,1
+54,Network Issue,Bangalore,1
+47,Recovering Issue,Visakhapatnam,1
+46,Recovering Issue,Jodhpur,1
+47,Recovering Issue,Vadodara,1
+30,Recovering Issue,Gurgaon,1
+30,Recovering Issue,Mohali,1
+39,Recovering Issue,Siliguri,1
+39,Recovering Issue,Surat,1
+30,Recovering Issue,Kochi,1
+39,Recovering Issue,Udaipur,1
+30,Recovering Issue,Jodhpur,1
+30,Recovering Issue,Hubli,1
+30,Recovering Issue,Gwalior,1
+30,Recovering Issue,Faridabad,1
+30,Recovering Issue,Ahmedabad,1
+30,Recovering Issue,Chennai,1
+30,Recovering Issue,Chandigarh,1
+30,Recovering Issue,Belgaum,1
+40,Recovering Issue,Bangalore,1
+30,Recovering Issue,Aurangabad,1
+30,Recovering Issue,Amritsar,1
+40,Recovering Issue,Chandigarh,1
+40,Recovering Issue,Chennai,1
+30,Recovering Issue,Mysore,1
+30,Recovering Issue,Noida,1
+30,Recovering Issue,Patna,1
+30,Recovering Issue,Salem,1
+39,Recovering Issue,Dehradun,1
+39,Recovering Issue,Delhi,1
+31,Productivity Issue,Bhopal,1
+39,Recovering Issue,Ghaziabad,1
+39,Recovering Issue,Gurgaon,1
+39,Recovering Issue,Guwahati,1
+30,Recovering Issue,Warangal,1
+39,Recovering Issue,Indore,1
+39,Recovering Issue,Jaipur,1
+39,Recovering Issue,Jamshedpur,1
+39,Recovering Issue,Jodhpur,1
+30,Recovering Issue,Vijayawada,1
+39,Recovering Issue,Kochi,1
+39,Recovering Issue,Lucknow,1
+39,Recovering Issue,Madurai,1
+30,Recovering Issue,Tiruchirappalli,1
+30,Recovering Issue,Thiruvananthapuram,1
+40,Recovering Issue,Coimbatore,1
+40,Recovering Issue,Delhi,1
+31,Productivity Issue,Guwahati,1
+27,Network Issue,Jamshedpur,1
+27,Network Issue,Warangal,1
+27,Network Issue,Vijayawada,1
+27,Network Issue,Vadodara,1
+27,Network Issue,Thiruvananthapuram,1
+27,Network Issue,Surat,1
+27,Network Issue,Siliguri,1
+27,Network Issue,Noida,1
+27,Network Issue,Kanpur,1
+27,Network Issue,Hyderabad,1
+40,Recovering Issue,Faridabad,1
+41,Guidance Request,Gwalior,1
+27,Network Issue,Chandigarh,1
+27,Network Issue,Agra,1
+26,Recovering Issue,Warangal,1
+41,Guidance Request,Jamshedpur,1
+41,Guidance Request,Jodhpur,1
+26,Recovering Issue,Vijayawada,1
+26,Recovering Issue,Vadodara,1
+28,Security Issue,Agra,1
+40,Recovering Issue,Warangal,1
+28,Security Issue,Guwahati,1
+40,Recovering Issue,Vadodara,1
+29,Hardware Issue,Ranchi,1
+29,Hardware Issue,Indore,1
+29,Hardware Issue,Hyderabad,1
+40,Recovering Issue,Jamshedpur,1
+29,Hardware Issue,Delhi,1
+29,Hardware Issue,Dehradun,1
+29,Hardware Issue,Coimbatore,1
+40,Recovering Issue,Mangalore,1
+29,Hardware Issue,Amritsar,1
+28,Security Issue,Surat,1
+28,Security Issue,Salem,1
+28,Security Issue,Raipur,1
+28,Security Issue,Mohali,1
+40,Recovering Issue,Salem,1
+28,Security Issue,Kolkata,1
+40,Recovering Issue,Thiruvananthapuram,1
+40,Recovering Issue,Udaipur,1
+39,Recovering Issue,Chennai,1
+39,Recovering Issue,Bhubaneswar,1
+26,Recovering Issue,Mangalore,1
+34,Recovering Issue,Ranchi,1
+34,Recovering Issue,Tiruchirappalli,1
+36,Recovering Issue,Noida,1
+36,Recovering Issue,Patna,1
+36,Recovering Issue,Thiruvananthapuram,1
+36,Recovering Issue,Udaipur,1
+36,Recovering Issue,Vadodara,1
+36,Recovering Issue,Vijayawada,1
+34,Recovering Issue,Siliguri,1
+37,Hardware Issue,Belgaum,1
+37,Hardware Issue,Mumbai,1
+34,Recovering Issue,Raipur,1
+37,Hardware Issue,Dehradun,1
+37,Hardware Issue,Delhi,1
+37,Hardware Issue,Ghaziabad,1
+34,Recovering Issue,Patna,1
+37,Hardware Issue,Indore,1
+37,Hardware Issue,Jodhpur,1
+37,Hardware Issue,Kochi,1
+36,Recovering Issue,Mysore,1
+36,Recovering Issue,Mumbai,1
+36,Recovering Issue,Mangalore,1
+34,Recovering Issue,Visakhapatnam,1
+35,Security Issue,Pune,1
+35,Security Issue,Jamshedpur,1
+35,Security Issue,Jaipur,1
+35,Security Issue,Udaipur,1
+35,Security Issue,Vadodara,1
+35,Security Issue,Visakhapatnam,1
+35,Security Issue,Chandigarh,1
+36,Recovering Issue,Aurangabad,1
+36,Recovering Issue,Bangalore,1
+35,Security Issue,Bhopal,1
+36,Recovering Issue,Coimbatore,1
+36,Recovering Issue,Dehradun,1
+36,Recovering Issue,Delhi,1
+36,Recovering Issue,Faridabad,1
+36,Recovering Issue,Ghaziabad,1
+36,Recovering Issue,Guwahati,1
+36,Recovering Issue,Kanpur,1
+37,Hardware Issue,Mohali,1
+34,Recovering Issue,Nagpur,1
+31,Productivity Issue,Hubli,1
+32,Recovering Issue,Guwahati,1
+38,Hardware Issue,Hubli,1
+32,Recovering Issue,Vadodara,1
+32,Recovering Issue,Noida,1
+32,Recovering Issue,Nagpur,1
+32,Recovering Issue,Mohali,1
+38,Hardware Issue,Kochi,1
+32,Recovering Issue,Jamshedpur,1
+38,Hardware Issue,Madurai,1
+32,Recovering Issue,Delhi,1
+34,Recovering Issue,Mumbai,1
+32,Recovering Issue,Chandigarh,1
+32,Recovering Issue,Bhopal,1
+32,Recovering Issue,Bangalore,1
+38,Hardware Issue,Raipur,1
+38,Hardware Issue,Salem,1
+31,Productivity Issue,Thiruvananthapuram,1
+38,Hardware Issue,Udaipur,1
+31,Productivity Issue,Patna,1
+38,Hardware Issue,Gwalior,1
+34,Recovering Issue,Amritsar,1
+34,Recovering Issue,Aurangabad,1
+38,Hardware Issue,Ghaziabad,1
+37,Hardware Issue,Pune,1
+37,Hardware Issue,Raipur,1
+37,Hardware Issue,Salem,1
+37,Hardware Issue,Siliguri,1
+37,Hardware Issue,Surat,1
+37,Hardware Issue,Udaipur,1
+37,Hardware Issue,Warangal,1
+34,Recovering Issue,Lucknow,1
+34,Recovering Issue,Kochi,1
+34,Recovering Issue,Kanpur,1
+34,Recovering Issue,Gwalior,1
+38,Hardware Issue,Bhopal,1
+34,Recovering Issue,Faridabad,1
+38,Hardware Issue,Chandigarh,1
+34,Recovering Issue,Dehradun,1
+34,Recovering Issue,Coimbatore,1
+34,Recovering Issue,Bhopal,1
+26,Recovering Issue,Salem,1
+26,Recovering Issue,Kochi,1
+19,Hardware Issue,Bhubaneswar,1
+45,Software Issue,Surat,1
+45,Software Issue,Madurai,1
+45,Software Issue,Mangalore,1
+45,Software Issue,Mohali,1
+20,Security Issue,Noida,1
+20,Security Issue,Mumbai,1
+45,Software Issue,Patna,1
+45,Software Issue,Salem,1
+45,Software Issue,Siliguri,1
+45,Software Issue,Visakhapatnam,1
+46,Recovering Issue,Kolkata,1
+46,Recovering Issue,Agra,1
+20,Security Issue,Madurai,1
+46,Recovering Issue,Belgaum,1
+46,Recovering Issue,Bhubaneswar,1
+46,Recovering Issue,Chennai,1
+46,Recovering Issue,Faridabad,1
+20,Security Issue,Jamshedpur,1
+46,Recovering Issue,Hyderabad,1
+45,Software Issue,Lucknow,1
+45,Software Issue,Jamshedpur,1
+45,Software Issue,Jaipur,1
+45,Software Issue,Indore,1
+21,Network Issue,Jodhpur,1
+21,Network Issue,Indore,1
+21,Network Issue,Hubli,1
+21,Network Issue,Gwalior,1
+21,Network Issue,Dehradun,1
+21,Network Issue,Bhubaneswar,1
+21,Network Issue,Amritsar,1
+20,Security Issue,Tiruchirappalli,1
+44,Software Issue,Thiruvananthapuram,1
+20,Security Issue,Thiruvananthapuram,1
+20,Security Issue,Siliguri,1
+44,Software Issue,Vadodara,1
+20,Security Issue,Ranchi,1
+20,Security Issue,Raipur,1
+45,Software Issue,Aurangabad,1
+45,Software Issue,Bhubaneswar,1
+45,Software Issue,Chennai,1
+46,Recovering Issue,Jamshedpur,1
+20,Security Issue,Indore,1
+21,Network Issue,Kolkata,1
+47,Recovering Issue,Madurai,1
+47,Recovering Issue,Ghaziabad,1
+19,Hardware Issue,Kolkata,1
+47,Recovering Issue,Hyderabad,1
+19,Hardware Issue,Kochi,1
+19,Hardware Issue,Kanpur,1
+47,Recovering Issue,Kanpur,1
+19,Hardware Issue,Indore,1
+19,Hardware Issue,Gwalior,1
+47,Recovering Issue,Mangalore,1
+46,Recovering Issue,Mohali,1
+19,Hardware Issue,Ghaziabad,1
+19,Hardware Issue,Delhi,1
+47,Recovering Issue,Nagpur,1
+47,Recovering Issue,Nashik,1
+47,Recovering Issue,Noida,1
+47,Recovering Issue,Patna,1
+47,Recovering Issue,Ranchi,1
+47,Recovering Issue,Surat,1
+47,Recovering Issue,Faridabad,1
+19,Hardware Issue,Mangalore,1
+19,Hardware Issue,Mysore,1
+47,Recovering Issue,Chennai,1
+20,Security Issue,Gwalior,1
+20,Security Issue,Guwahati,1
+46,Recovering Issue,Salem,1
+46,Recovering Issue,Siliguri,1
+46,Recovering Issue,Surat,1
+20,Security Issue,Coimbatore,1
+46,Recovering Issue,Udaipur,1
+20,Security Issue,Agra,1
+19,Hardware Issue,Warangal,1
+47,Recovering Issue,Ahmedabad,1
+19,Hardware Issue,Udaipur,1
+47,Recovering Issue,Aurangabad,1
+19,Hardware Issue,Siliguri,1
+47,Recovering Issue,Belgaum,1
+19,Hardware Issue,Pune,1
+19,Hardware Issue,Noida,1
+19,Hardware Issue,Nashik,1
+21,Network Issue,Kanpur,1
+44,Software Issue,Madurai,1
+26,Recovering Issue,Jodhpur,1
+42,Configuration Issue,Jamshedpur,1
+25,Security Issue,Mumbai,1
+25,Security Issue,Lucknow,1
+25,Security Issue,Kochi,1
+25,Security Issue,Gurgaon,1
+25,Security Issue,Coimbatore,1
+25,Security Issue,Chennai,1
+25,Security Issue,Chandigarh,1
+25,Security Issue,Belgaum,1
+25,Security Issue,Amritsar,1
+42,Configuration Issue,Salem,1
+42,Configuration Issue,Lucknow,1
+24,Application Issue,Pune,1
+42,Configuration Issue,Mangalore,1
+24,Application Issue,Mangalore,1
+42,Configuration Issue,Nagpur,1
+24,Application Issue,Madurai,1
+24,Application Issue,Kanpur,1
+24,Application Issue,Jamshedpur,1
+25,Security Issue,Nashik,1
+25,Security Issue,Pune,1
+25,Security Issue,Raipur,1
+25,Security Issue,Ranchi,1
+41,Guidance Request,Mysore,1
+26,Recovering Issue,Gwalior,1
+26,Recovering Issue,Gurgaon,1
+26,Recovering Issue,Ghaziabad,1
+26,Recovering Issue,Delhi,1
+26,Recovering Issue,Dehradun,1
+26,Recovering Issue,Coimbatore,1
+26,Recovering Issue,Chennai,1
+26,Recovering Issue,Bangalore,1
+41,Guidance Request,Thiruvananthapuram,1
+41,Guidance Request,Tiruchirappalli,1
+41,Guidance Request,Udaipur,1
+25,Security Issue,Vadodara,1
+25,Security Issue,Tiruchirappalli,1
+25,Security Issue,Thiruvananthapuram,1
+25,Security Issue,Siliguri,1
+25,Security Issue,Salem,1
+24,Application Issue,Hyderabad,1
+24,Application Issue,Ghaziabad,1
+21,Network Issue,Patna,1
+22,Network Issue,Chandigarh,1
+44,Software Issue,Ahmedabad,1
+22,Network Issue,Jamshedpur,1
+44,Software Issue,Belgaum,1
+22,Network Issue,Indore,1
+22,Network Issue,Ghaziabad,1
+44,Software Issue,Dehradun,1
+22,Network Issue,Chennai,1
+44,Software Issue,Faridabad,1
+22,Network Issue,Bhubaneswar,1
+24,Application Issue,Bhopal,1
+22,Network Issue,Amritsar,1
+22,Network Issue,Ahmedabad,1
+21,Network Issue,Udaipur,1
+21,Network Issue,Thiruvananthapuram,1
+21,Network Issue,Ranchi,1
+21,Network Issue,Raipur,1
+44,Software Issue,Kochi,1
+21,Network Issue,Pune,1
+43,Software Issue,Warangal,1
+43,Software Issue,Visakhapatnam,1
+43,Software Issue,Thiruvananthapuram,1
+43,Software Issue,Siliguri,1
+24,Application Issue,Bangalore,1
+42,Configuration Issue,Vadodara,1
+42,Configuration Issue,Vijayawada,1
+22,Network Issue,Raipur,1
+43,Software Issue,Belgaum,1
+43,Software Issue,Bhopal,1
+43,Software Issue,Bhubaneswar,1
+43,Software Issue,Chennai,1
+43,Software Issue,Dehradun,1
+22,Network Issue,Mysore,1
+43,Software Issue,Hubli,1
+43,Software Issue,Indore,1
+43,Software Issue,Kanpur,1
+43,Software Issue,Kolkata,1
+43,Software Issue,Mangalore,1
+43,Software Issue,Noida,1
+43,Software Issue,Patna,1
+27,Network Issue,Amritsar,1
