@@ -1,5 +1,12 @@
 # Customer Support Ticket Classification and Hotspot Analysis
 
+Run the files as follows:-
+
+    clustring.py Data Clean up, Embedding, clustering, and exporting
+    model_training.py Training of the model Linear Svc
+    testing.py:- Testing via terminal 
+    result.py:- Hotsport Map generated 
+
 ## Overview
 
 This project implements an end-to-end Machine Learning and Natural Language Processing pipeline for customer support ticket analysis. The system automatically discovers issue categories from customer tickets, trains a classifier to predict ticket categories, and visualizes issue hotspots across cities using an interactive India map.
